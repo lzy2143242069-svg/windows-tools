@@ -1,0 +1,12 @@
+# PyInstaller build artifacts
+*/build/
+*/dist/
+*/__pycache__/
+*.spec
+
+# Data files (user-specific)
+*/data/*.json
+
+# IDE
+.idea/
+.vscode/
