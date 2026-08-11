@@ -1,0 +1,1 @@
+# Windows 工具集\n\n> 实用 Windows 小工具合集\n\n## 工具列表\n\n### boot-manager\n\n启动项管理工具，管理 Windows 开机自启程序。\n\n### daily-planner\n\n日程规划工具。\n\n### valorant-fps-optimizer\n\nValorant（无畏契约）FPS 优化脚本，通过系统级调整提升游戏帧率。\n\n## 使用\n\n各工具目录下有独立的使用说明。
